@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>عمهم في المجال | حلول احترافية لتغليف ولصق حافلات الشركات</title>
+    <meta name="description" content="عمهم في المجال - خدمات فاميه، سي ثرو، فينيل، وبرنت وكت للحافلات والمركبات. تنفيذ احترافي بلمسة آمنة للشركات." />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['"IBM Plex Sans Arabic"', 'Tajawal', 'Cairo', 'ui-sans-serif', 'system-ui']
+            },
+            colors: {
+              brand: {
+                50: '#f7f9ff',
+                100: '#e6eeff',
+                200: '#c2d6ff',
+                300: '#99baff',
+                400: '#6b97f7',
+                500: '#3b82f6',
+                600: '#1d4ed8',
+                700: '#1e40af',
+                800: '#1e3a8a',
+                900: '#172554'
+              },
+              accent: {
+                500: '#0ea5a3',
+                600: '#0d9488',
+                700: '#0f766e'
+              }
+            },
+            boxShadow: {
+              soft: '0 6px 24px rgba(0,0,0,0.06)'
+            }
+          }
+        }
+      }
+    </script>
+
+    <style>
+      html { scroll-behavior: smooth; }
+      /* ضمان ظهور الشعار واحترام مقاس SVG + إبراز خفيف للحواف */
+      header img.logo-img {
+        height: auto;
+        width: auto;
+        max-height: 3.5rem; /* 56px على الشاشات المتوسطة وما فوق */
+        filter: drop-shadow(0 0 0.5px rgba(0,0,0,.6)) drop-shadow(0 2px 8px rgba(0,0,0,.08));
+      }
+      @media (max-width: 640px) {
+        header img.logo-img { max-height: 2.75rem; /* 44px للجوال */ }
+      }
+    </style>
+  </head>
+  <body class="bg-white text-gray-900 font-sans">
+    <!-- Header / Navbar -->
+    <header class="sticky top-0 z-50 backdrop-blur bg-gray-50/95 border-b border-gray-100">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between py-2">
+          <a href="#home" class="flex items-center gap-3 shrink-0" aria-label="العودة للرئيسية">
+            <img src="assets/logo.svg" alt="شعار عمهم في المجال" class="logo-img h-11 md:h-14 w-auto" loading="eager" />
+            <span class="sr-only">عمهم في المجال</span>
+          </a>
+
+          <nav class="hidden md:flex items-center gap-6 text-sm font-medium">
+            <a href="#home" class="hover:text-brand-700 transition-colors">الرئيسية</a>
+            <a href="#services" class="hover:text-brand-700 transition-colors">الخدمات</a>
+            <a href="#about" class="hover:text-brand-700 transition-colors">من نحن</a>
+            <a href="#gallery" class="hover:text-brand-700 transition-colors">معرض الأعمال</a>
+            <a href="#contact" class="hover:text-brand-700 transition-colors">تواصل معنا</a>
+          </nav>
+
+          <div class="hidden md:flex items-center gap-3">
+            <a href="https://wa.me/201155511713" target="_blank" rel="noopener" class="inline-flex items-center gap-2 rounded-lg bg-brand-700 px-4 py-2 text-white shadow-soft hover:bg-brand-800 focus:outline-none focus:ring-2 focus:ring-brand-300">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="h-5 w-5">
+                <path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.62-6.003C.122 5.281 5.403 0 12.057 0c3.17 0 6.155 1.237 8.4 3.484a11.82 11.82 0 013.5 8.414c-.003 6.654-5.284 11.935-11.94 11.935a11.9 11.9 0 01-6.003-1.617L.057 24zm6.597-3.807c1.72.995 3.276 1.591 5.392 1.593 5.448.003 9.886-4.43 9.889-9.877.002-5.462-4.415-9.89-9.881-9.893-5.452-.003-9.89 4.43-9.893 9.882a9.82 9.82 0 001.742 5.574l-.999 3.648 3.75-.927zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.767.967-.94 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.173.198-.297.297-.495.099-.198.05-.372-.025-.521-.074-.149-.669-1.612-.916-2.206-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.262.489 1.694.626.712.227 1.36.195 1.872.118.571-.085 1.758-.718 2.006-1.412.248-.694.248-1.289.173-1.412z"/>
+              </svg>
+              واتساب
+            </a>
+          </div>
+
+          <button id="menuBtn" class="md:hidden inline-flex items-center justify-center rounded-md p-2 text-gray-700 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-brand-300" aria-label="فتح القائمة" aria-expanded="false">
+            <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobileNav" class="md:hidden hidden border-t border-gray-100 bg-white/95">
+        <nav class="mx-auto max-w-7xl px-4 py-3 flex flex-col gap-3 text-sm font-medium">
+          <a href="#home" class="hover:text-brand-700">الرئيسية</a>
+          <a href="#services" class="hover:text-brand-700">الخدمات</a>
+          <a href="#about" class="hover:text-brand-700">من نحن</a>
+          <a href="#gallery" class="hover:text-brand-700">معرض الأعمال</a>
+          <a href="#contact" class="hover:text-brand-700">تواصل معنا</a>
+          <a href="https://wa.me/201155511713" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 rounded-lg bg-brand-700 px-4 py-2 text-white shadow-soft hover:bg-brand-800">
+            واتساب سريع
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="home" class="relative">
+      <!-- Hero -->
+      <section class="relative overflow-hidden">
+        <div class="absolute inset-0 -z-10 bg-gradient-to-b from-gray-50 via-white to-white"></div>
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16 sm:py-20 lg:py-24">
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+            <div>
+              <div class="inline-flex items-center gap-2 rounded-full border border-gray-200 bg-white px-3 py-1 text-xs text-gray-600"><span class="inline-block h-2 w-2 rounded-full bg-brand-700"></span> حلول الشركات والمركبات</div>
+              <h1 class="mt-4 text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-gray-900 leading-[1.25]">
+                عمهم في المجال
+                <span class="block mt-2 text-transparent bg-clip-text bg-gradient-to-r from-brand-700 to-accent-600">خدمات لصق وتغليف احترافية لحافلات السياحة والمركبات</span>
+              </h1>
+              <p class="mt-5 text-gray-600 text-base sm:text-lg leading-8">تنفيذ آمن ومدروس يركز على جودة الخامة ودقة التركيب وحماية المركبة. نتعامل بثقة مع الشركات ونوفر تجربة مرتبة من أول تواصل حتى التسليم.</p>
+              <div class="mt-8 flex flex-wrap gap-3">
+                <a href="#services" class="inline-flex items-center justify-center rounded-lg bg-gray-900 px-5 py-3 text-white shadow-soft hover:bg-gray-800">استكشف الخدمات</a>
+                <a href="#contact" class="inline-flex items-center justify-center rounded-lg border border-gray-300 px-5 py-3 text-gray-900 hover:border-brand-700 hover:text-brand-700">اطلب عرض سعر</a>
+              </div>
+              <ul class="mt-8 grid grid-cols-2 gap-3 text-sm text-gray-600">
+                <li class="flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-brand-700"></span> خامات أصلية ومعتمدة</li>
+                <li class="flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-brand-700"></span> التزام بالمواعيد</li>
+                <li class="flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-brand-700"></span> عناية وسلامة للمركبة</li>
+                <li class="flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-brand-700"></span> مناسب لاحتياجات الشركات</li>
+              </ul>
+            </div>
+
+            <div class="relative">
+              <div class="aspect-[4/3] w-full overflow-hidden rounded-2xl border border-gray-200 shadow-soft">
+                <img src="https://images.unsplash.com/photo-1558981403-c5f9899a28bc?q=80&w=1400&auto=format&fit=crop" alt="تغليف ولصق احترافي على مركبة" class="h-full w-full object-cover" loading="lazy" />
+              </div>
+              <div class="absolute -bottom-6 -start-6 hidden sm:block rounded-xl bg-white p-4 shadow-soft border border-gray-200">
+                <div class="text-xs text-gray-600">مالك ومدير التنفيذ</div>
+                <div class="font-semibold">عبد الرحمن سلام (أبو عمر)</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services -->
+      <section id="services" class="py-16 sm:py-20 lg:py-24 bg-gray-50">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="flex items-end justify-between gap-4">
+            <div>
+              <h2 class="text-2xl sm:text-3xl font-extrabold text-gray-900">الخدمات</h2>
+              <p class="mt-2 text-gray-600">تغطية كاملة لاحتياجات الشركات والمركبات.</p>
+            </div>
+            <a href="#contact" class="hidden sm:inline-flex items-center rounded-lg border border-gray-300 px-4 py-2 text-sm hover:border-brand-700 hover:text-brand-700">اطلب عرض سعر</a>
+          </div>
+
+          <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <article class="group rounded-2xl bg-white border border-gray-200 p-6 shadow-soft hover:shadow-md transition-shadow">
+              <div class="flex items-center justify-between">
+                <h3 class="font-bold text-lg">فاميه (تظليل الزجاج)</h3>
+                <span class="inline-flex items-center justify-center h-10 w-10 rounded-full bg-gray-900 text-white">٪</span>
+              </div>
+              <p class="mt-3 text-sm text-gray-600">درجات تظليل متعددة مع حماية من الأشعة وتقليل الحرارة داخل المركبة.</p>
+              <ul class="mt-4 space-y-2 text-sm text-gray-700">
+                <li class="flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-brand-700"></span> قص دقيق مع حواف نظيفة</li>
+                <li class="flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-brand-700"></span> خامات مقاومة للتقشير والبقع</li>
+              </ul>
+            </article>
+
+            <article class="group rounded-2xl bg-white border border-gray-200 p-6 shadow-soft hover:shadow-md transition-shadow">
+              <div class="flex items-center justify-between">
+                <h3 class="font-bold text-lg">سي ثرو (One-Way Vision)</h3>
+                <span class="inline-flex items-center justify-center h-10 w-10 rounded-full bg-gray-900 text-white">⟲</span>
+              </div>
+              <p class="mt-3 text-sm text-gray-600">طباعة وتركيب رؤية أحادية الاتجاه للإعلانات على الزجاج مع الحفاظ على الرؤية الداخلية.</p>
+              <ul class="mt-4 space-y-2 text-sm text-gray-700">
+                <li class="flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-brand-700"></span> ثبات ألوان ممتاز</li>
+                <li class="flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-brand-700"></span> قابلية للصيانة والتنظيف</li>
+              </ul>
+            </article>
+
+            <article class="group rounded-2xl bg-white border border-gray-200 p-6 shadow-soft hover:shadow-md transition-shadow">
+              <div class="flex items-center justify-between">
+                <h3 class="font-bold text-lg">فينيل (Vinyl Wrap)</h3>
+                <span class="inline-flex items-center justify-center h-10 w-10 rounded-full bg-gray-900 text-white">⛶</span>
+              </div>
+              <p class="mt-3 text-sm text-gray-600">تغليف كامل أو جزئي بلمسة احترافية لحماية وتخصيص مظهر المركبة.</p>
+              <ul class="mt-4 space-y-2 text-sm text-gray-700">
+                <li class="flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-brand-700"></span> تطبيق بدون فقاعات</li>
+                <li class="flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-brand-700"></span> تشطيب نظيف وعمر افتراضي ممتاز</li>
+              </ul>
+            </article>
+
+            <article class="group rounded-2xl bg-white border border-gray-200 p-6 shadow-soft hover:shadow-md transition-shadow">
+              <div class="flex items-center justify-between">
+                <h3 class="font-bold text-lg">برنت وكت (Print & Cut)</h3>
+                <span class="inline-flex items-center justify-center h-10 w-10 rounded-full bg-gray-900 text-white">✂</span>
+              </div>
+              <p class="mt-3 text-sm text-gray-600">طباعة وقص تفريغ للشعارات والعناصر الإعلانية بدقة عالية وتركيب متقن.</p>
+              <ul class="mt-4 space-y-2 text-sm text-gray-700">
+                <li class="flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-brand-700"></span> أحبار مقاومة للعوامل الجوية</li>
+                <li class="flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-brand-700"></span> التزام بالهوية البصرية</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section id="about" class="py-16 sm:py-20 lg:py-24">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+            <div>
+              <h2 class="text-2xl sm:text-3xl font-extrabold text-gray-900">من نحن</h2>
+              <p class="mt-4 text-gray-700 leading-8">نحن فريق متخصص تحت اسم <span class="font-semibold">"عمهم في المجال"</span> بقيادة <span class="font-semibold">عبد الرحمن سلام (أبو عمر)</span>. نركز على تنفيذ حلول التغليف واللصق للمركبات والحافلات بأسلوب مهني يحترم وقت العميل وممتلكاته.</p>
+              <ul class="mt-6 space-y-3 text-gray-700">
+                <li class="flex items-start gap-3"><span class="mt-1 h-1.5 w-1.5 rounded-full bg-brand-700"></span> التزام واضح من أول معاينة حتى التسليم.</li>
+                <li class="flex items-start gap-3"><span class="mt-1 h-1.5 w-1.5 rounded-full bg-brand-700"></span> استخدام خامات أصلية مع الأدوات المناسبة لكل نوع سطح.</li>
+                <li class="flex items-start gap-3"><span class="mt-1 h-1.5 w-1.5 rounded-full bg-brand-700"></span> جاهزية للتعامل مع الشركات والمؤسسات.</li>
+              </ul>
+              <div class="mt-6 flex flex-wrap gap-3 text-sm text-gray-600">
+                <span class="inline-flex items-center rounded-full border border-gray-300 px-3 py-1">جودة تشطيب</span>
+                <span class="inline-flex items-center rounded-full border border-gray-300 px-3 py-1">مواعيد دقيقة</span>
+                <span class="inline-flex items-center rounded-full border border-gray-300 px-3 py-1">سلامة المركبة</span>
+              </div>
+            </div>
+            <div class="relative">
+              <div class="overflow-hidden rounded-2xl border border-gray-200 shadow-soft">
+                <img src="https://images.unsplash.com/photo-1529070538774-1843cb3265df?q=80&w=1400&auto=format&fit=crop" alt="فريق عمل أثناء تركيب فينيل على حافلة" class="h-full w-full object-cover" loading="lazy" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Gallery -->
+      <section id="gallery" class="py-16 sm:py-20 lg:py-24 bg-gray-50">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="flex items-end justify-between gap-4">
+            <div>
+              <h2 class="text-2xl sm:text-3xl font-extrabold text-gray-900">معرض الأعمال</h2>
+              <p class="mt-2 text-gray-600">نماذج من التنفيذ على المركبات والحافلات.</p>
+            </div>
+          </div>
+
+          <div class="mt-8 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
+            <button class="group relative overflow-hidden rounded-xl border border-gray-200 focus:outline-none" data-lightbox-src="https://images.unsplash.com/photo-1517940310602-65f5b48f6f70?q=80&w=1400&auto=format&fit=crop" aria-label="عرض الصورة بالحجم الكامل">
+              <img src="https://images.unsplash.com/photo-1517940310602-65f5b48f6f70?q=80&w=600&auto=format&fit=crop" alt="تفاصيل قص وكت دقيق" class="h-40 w-full object-cover transition-transform group-hover:scale-105" loading="lazy" />
+            </button>
+            <button class="group relative overflow-hidden rounded-xl border border-gray-200 focus:outline-none" data-lightbox-src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?q=80&w=1400&auto=format&fit=crop">
+              <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?q=80&w=600&auto=format&fit=crop" alt="تطبيق فينيل على السطح الجانبي" class="h-40 w-full object-cover transition-transform group-hover:scale-105" loading="lazy" />
+            </button>
+            <button class="group relative overflow-hidden rounded-xl border border-gray-200 focus:outline-none" data-lightbox-src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=1400&auto=format&fit=crop">
+              <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=600&auto=format&fit=crop" alt="تغليف خارجي بالكامل" class="h-40 w-full object-cover transition-transform group-hover:scale-105" loading="lazy" />
+            </button>
+            <button class="group relative overflow-hidden rounded-xl border border-gray-200 focus:outline-none" data-lightbox-src="https://images.unsplash.com/photo-1516116216624-53e697fedbea?q=80&w=1400&auto=format&fit=crop">
+              <img src="https://images.unsplash.com/photo-1516116216624-53e697fedbea?q=80&w=600&auto=format&fit=crop" alt="فاميه بدرجات مختلفة على الزجاج" class="h-40 w-full object-cover transition-transform group-hover:scale-105" loading="lazy" />
+            </button>
+            <button class="group relative overflow-hidden rounded-xl border border-gray-200 focus:outline-none" data-lightbox-src="https://images.unsplash.com/photo-1518306727298-4c17e1bfec0e?q=80&w=1400&auto=format&fit=crop">
+              <img src="https://images.unsplash.com/photo-1518306727298-4c17e1bfec0e?q=80&w=600&auto=format&fit=crop" alt="سي ثرو بطباعة واضحة" class="h-40 w-full object-cover transition-transform group-hover:scale-105" loading="lazy" />
+            </button>
+            <button class="group relative overflow-hidden rounded-xl border border-gray-200 focus:outline-none" data-lightbox-src="https://images.unsplash.com/photo-1469285994282-454ceb49e63c?q=80&w=1400&auto=format&fit=crop">
+              <img src="https://images.unsplash.com/photo-1469285994282-454ceb49e63c?q=80&w=600&auto=format&fit=crop" alt="تفاصيل تشطيب نظيفة" class="h-40 w-full object-cover transition-transform group-hover:scale-105" loading="lazy" />
+            </button>
+            <button class="group relative overflow-hidden rounded-xl border border-gray-200 focus:outline-none" data-lightbox-src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?q=80&w=1400&auto=format&fit=crop">
+              <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?q=80&w=600&auto=format&fit=crop" alt="تصميمات برنت وكت" class="h-40 w-full object-cover transition-transform group-hover:scale-105" loading="lazy" />
+            </button>
+            <button class="group relative overflow-hidden rounded-xl border border-gray-200 focus:outline-none" data-lightbox-src="https://images.unsplash.com/photo-1502877338535-766e1452684a?q=80&w=1400&auto=format&fit=crop">
+              <img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?q=80&w=600&auto=format&fit=crop" alt="مركبة بعد التغليف النهائي" class="h-40 w-full object-cover transition-transform group-hover:scale-105" loading="lazy" />
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="py-16 sm:py-20 lg:py-24">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16">
+            <div>
+              <h2 class="text-2xl sm:text-3xl font-extrabold text-gray-900">تواصل معنا</h2>
+              <p class="mt-3 text-gray-700">يسعدنا خدمتك وتقديم أفضل حل يناسب احتياجك.</p>
+              <div class="mt-6 space-y-4">
+                <a href="tel:+201155511713" class="flex items-center gap-3 text-gray-800 hover:text-brand-700"><span class="inline-flex h-9 w-9 items-center justify-center rounded-full bg-gray-100">📞</span><span class="font-medium">+20 11 55511713</span></a>
+                <a href="https://wa.me/201155511713" target="_blank" rel="noopener" class="flex items-center gap-3 text-gray-800 hover:text-brand-700"><span class="inline-flex h-9 w-9 items-center justify-center rounded-full bg-gray-100">💬</span><span class="font-medium">واتساب مباشر</span></a>
+                <a href="mailto:info@example.com" class="flex items-center gap-3 text-gray-800 hover:text-brand-700"><span class="inline-flex h-9 w-9 items-center justify-center rounded-full bg-gray-100">✉️</span><span class="font-medium">info@example.com</span></a>
+              </div>
+              <div class="mt-8 rounded-xl border border-gray-200 bg-gray-50 p-4 text-sm text-gray-700">نخدم الشركات والمؤسسات ونوفر جداول تنفيذ مرنة وفقًا لخط سير المركبات.</div>
+            </div>
+
+            <div>
+              <form id="quoteForm" class="rounded-2xl border border-gray-200 p-6 shadow-soft bg-white">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="name" class="block text-sm font-medium text-gray-700">الاسم</label>
+                    <input id="name" name="name" type="text" required class="mt-1 w-full rounded-lg border-gray-300 focus:border-brand-700 focus:ring-brand-700" placeholder="الاسم الكامل" />
+                  </div>
+                  <div>
+                    <label for="phone" class="block text-sm font-medium text-gray-700">رقم الهاتف</label>
+                    <input id="phone" name="phone" type="tel" required class="mt-1 w-full rounded-lg border-gray-300 focus:border-brand-700 focus:ring-brand-700" placeholder="مثال: 01000000000" />
+                  </div>
+                  <div>
+                    <label for="company" class="block text-sm font-medium text-gray-700">الشركة (اختياري)</label>
+                    <input id="company" name="company" type="text" class="mt-1 w-full rounded-lg border-gray-300 focus:border-brand-700 focus:ring-brand-700" placeholder="اسم الشركة" />
+                  </div>
+                  <div>
+                    <label for="service" class="block text-sm font-medium text-gray-700">نوع الخدمة</label>
+                    <select id="service" name="service" class="mt-1 w-full rounded-lg border-gray-300 focus:border-brand-700 focus:ring-brand-700">
+                      <option>فاميه</option>
+                      <option>سي ثرو</option>
+                      <option>فينيل</option>
+                      <option>برنت وكت</option>
+                    </select>
+                  </div>
+                  <div class="sm:col-span-2">
+                    <label for="message" class="block text-sm font-medium text-gray-700">تفاصيل إضافية</label>
+                    <textarea id="message" name="message" rows="4" class="mt-1 w-full rounded-lg border-gray-300 focus:border-brand-700 focus:ring-brand-700" placeholder="عدد المركبات، المقاس، الموقع، الموعد المقترح..."></textarea>
+                  </div>
+                </div>
+                <div class="mt-6 flex flex-wrap gap-3">
+                  <button type="submit" class="inline-flex items-center justify-center rounded-lg bg-brand-700 px-5 py-3 text-white shadow-soft hover:bg-brand-800">إرسال عبر واتساب</button>
+                  <a href="#services" class="inline-flex items-center justify-center rounded-lg border border-gray-300 px-5 py-3 hover:border-brand-700 hover:text-brand-700">العودة للخدمات</a>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="border-t border-gray-100 bg-white">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p class="text-sm text-gray-600">© <span id="year"></span> عمهم في المجال — جميع الحقوق محفوظة.</p>
+        <div class="text-sm text-gray-600">بإدارة: عبد الرحمن سلام (أبو عمر)</div>
+      </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="fixed inset-0 z-[60] hidden items-center justify-center bg-black/70 p-4">
+      <button id="lightboxClose" class="absolute top-4 end-4 rounded-full bg-white/20 p-2 text-white hover:bg-white/30" aria-label="إغلاق">
+        <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <img id="lightboxImg" src="" alt="صورة مكبرة" class="max-h-[85vh] w-auto rounded-xl shadow-2xl" />
+    </div>
+
+    <script>
+      // سنة في الفوتر
+      document.getElementById('year').textContent = new Date().getFullYear();
+
+      // قائمة الموبايل
+      const menuBtn = document.getElementById('menuBtn');
+      const mobileNav = document.getElementById('mobileNav');
+      menuBtn?.addEventListener('click', () => {
+        const isOpen = !mobileNav.classList.contains('hidden');
+        if (isOpen) {
+          mobileNav.classList.add('hidden');
+          menuBtn.setAttribute('aria-expanded', 'false');
+        } else {
+          mobileNav.classList.remove('hidden');
+          menuBtn.setAttribute('aria-expanded', 'true');
+        }
+      });
+
+      // لايت بوكس للمعرض
+      const lightbox = document.getElementById('lightbox');
+      const lightboxImg = document.getElementById('lightboxImg');
+      const lightboxClose = document.getElementById('lightboxClose');
+      document.querySelectorAll('[data-lightbox-src]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const src = btn.getAttribute('data-lightbox-src');
+          lightboxImg.src = src;
+          lightbox.classList.remove('hidden');
+          lightbox.classList.add('flex');
+        });
+      });
+      function closeLightbox() {
+        lightbox.classList.add('hidden');
+        lightbox.classList.remove('flex');
+        lightboxImg.src = '';
+      }
+      lightboxClose.addEventListener('click', closeLightbox);
+      lightbox.addEventListener('click', (e) => {
+        if (e.target === lightbox) closeLightbox();
+      });
+
+      // إرسال النموذج عبر واتساب
+      const quoteForm = document.getElementById('quoteForm');
+      quoteForm?.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('name').value.trim();
+        const phone = document.getElementById('phone').value.trim();
+        const company = document.getElementById('company').value.trim();
+        const service = document.getElementById('service').value;
+        const message = document.getElementById('message').value.trim();
+        const target = '201155511713'; // ضع رقم الواتساب هنا بدون +
+        const text = `طلب عرض سعر%0Aالاسم: ${encodeURIComponent(name)}%0Aالهاتف: ${encodeURIComponent(phone)}%0Aالشركة: ${encodeURIComponent(company || '—')}%0Aالخدمة: ${encodeURIComponent(service)}%0Aالتفاصيل: ${encodeURIComponent(message || '—')}`;
+        const url = `https://wa.me/${target}?text=${text}`;
+        window.open(url, '_blank');
+      });
+    </script>
+  </body>
+  </html>
+
+
